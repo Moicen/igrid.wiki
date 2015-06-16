@@ -4,8 +4,6 @@ Igrid is a lightweight jQuery plugin for data manipulations.
 It decorates a `<table>` element to show mutlple rows of data, support click to sort, paging, show subGrid.
 Developers can also use the advance options to give more custom and powerful manipulations for user.
 
-[TOC]
-
 ## Usage ##
 
 * Common usage 
@@ -49,6 +47,7 @@ Developers can also use the advance options to give more custom and powerful man
     }
 	```
 * Use `customCol` property to init a custom column 
+
 	```javascript
 	customCol: {
         label: "Action",
@@ -63,6 +62,7 @@ Developers can also use the advance options to give more custom and powerful man
     }
 	```
 * Verify inputs before row save 
+
 	```javascript
 	handler: {
        beforeCellSave: function (value, field, ridx) {
@@ -78,7 +78,8 @@ Developers can also use the advance options to give more custom and powerful man
         }
     }
 	```
-* Use SubGrid to show detail information of each row 
+* Use SubGrid to show detail information of each row
+
 	```javascript
 	subGrid: {
         enable: true,
